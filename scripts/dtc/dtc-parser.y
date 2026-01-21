@@ -36,7 +36,7 @@ extern int treesource_error;
 static unsigned long long eval_literal(const char *s, int base, int bits);
 static unsigned char eval_char_literal(const char *s);
 %}
-
+%locations
 %union {
 	char *propnodename;
 	char *literal;
